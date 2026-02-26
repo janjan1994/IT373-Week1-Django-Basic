@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block title %}Home{% endblock %}
+{% block content %}
+    <h1>Welcome to the Home Page</h1>
+    <p>This is the home page of our website. Feel free to explore!</p>
+    <ul>
+        <li>Course: {{course}}</li>
+        <li>Week: {{week1}}</li>
+    </ul>
+
+    <p>Try the <a href="{% url 'about' %}">About</a> page.</p>
+{% endblock content %}
